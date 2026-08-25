@@ -32,13 +32,12 @@
 
 ---
 
-### 📊 GitHub Activity & Stats
+### 📈 GitHub Analytics & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Shiny-byte&show_icons=true&theme=radical&hide_border=true" alt="Shiny-byte's GitHub Stats" width="48%">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Shiny-byte&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="48%">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shiny-byte&theme=tokyo-night&hide_border=true&area=true" width="97%" alt="Contribution Graph" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Shiny-byte&theme=radical&hide_border=true" alt="GitHub Streak" width="97%">
+  <img src="https://streak-stats.demolab.com?user=Shiny-byte&theme=tokyonight&hide_border=true&ring=7aa2f7&fire=7dcfff&currStreakLabel=7aa2f7" width="97%" alt="GitHub Streak" />
 </p>
